@@ -1,1 +1,416 @@
-PCFET0NUWVBFIGh0bWw+PGh0bWwgbGFuZz0iemgtQ04iPjxoZWFkPjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij48bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLGluaXRpYWwtc2NhbGU9MSI+PHRpdGxlPuatjOihjMK355W25Lujwrflhbbku5bkvZzogIXvvIgxLzHvvIkgLSDor5cgLSDojYbljZfmnZ7mopM8L3RpdGxlPjxsaW5rIHJlbD0ic3R5bGVzaGVldCIgaHJlZj0iaHR0cHM6Ly9qaW5nbmFuLm5ldC9hc3NldHMvaW5rLmNzcyI+PHNjcmlwdD4oZnVuY3Rpb24oKXt2YXIgdD1sb2NhbFN0b3JhZ2UuZ2V0SXRlbSgnam5uei10aGVtZScpfHwnbGlnaHQnO2RvY3VtZW50LmRvY3VtZW50RWxlbWVudC5zZXRBdHRyaWJ1dGUoJ2RhdGEtdGhlbWUnLHQpfSkoKTsKZnVuY3Rpb24gdG9nZ2xlVGhlbWUoKXt2YXIgYz1kb2N1bWVudC5kb2N1bWVudEVsZW1lbnQuZ2V0QXR0cmlidXRlKCdkYXRhLXRoZW1lJyk9PT0nZGFyayc/J2xpZ2h0JzonZGFyayc7ZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50LnNldEF0dHJpYnV0ZSgnZGF0YS10aGVtZScsYyk7bG9jYWxTdG9yYWdlLnNldEl0ZW0oJ2pubnotdGhlbWUnLGMpO2RvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoJy50aGVtZS1idG4nKS5mb3JFYWNoKGZ1bmN0aW9uKGIpe2IudGV4dENvbnRlbnQ9Yz09PSdkYXJrJz8n4piAJzon4pi+J30pfQpmdW5jdGlvbiB0b2dnbGVNZW51KCl7dmFyIG09ZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ21lbnUnKTttLmNsYXNzTGlzdC50b2dnbGUoJ29wZW4nKX08L3NjcmlwdD48bGluayByZWw9InN0eWxlc2hlZXQiIGhyZWY9Ii4uL3NpdGUtZXh0cmEuY3NzIj48L2hlYWQ+PGJvZHk+CjxkaXYgY2xhc3M9InRvcGJhciI+PGEgY2xhc3M9ImJyYW5kIiBocmVmPSIuLi9pbmRleC5odG1sIj48c3BhbiBjbGFzcz0ic3RhbXAiPuiNhjwvc3Bhbj7ojYbljZfmnZ7mopM8c21hbGw+6K+XPC9zbWFsbD48L2E+PG5hdiBjbGFzcz0idG9wbmF2Ij48YSBocmVmPSJodHRwczovL3NoaS5qaW5nbmFuLm5ldCI+6K+XPC9hPjxhIGhyZWY9Imh0dHBzOi8vY2kuamluZ25hbi5uZXQiPuivjTwvYT48YSBocmVmPSJodHRwczovL3F1LmppbmduYW4ubmV0Ij7mm7I8L2E+PGEgaHJlZj0iaHR0cHM6Ly94aWFvc2h1by5qaW5nbmFuLm5ldCI+5bCP6K+0PC9hPjxhIGhyZWY9Imh0dHBzOi8vc2hpc2h1LmppbmduYW4ubmV0Ij7lj7LkuaY8L2E+PGEgaHJlZj0iaHR0cHM6Ly9qaW5nc2h1LmppbmduYW4ubmV0Ij7nu4/kuaY8L2E+PGEgaHJlZj0iaHR0cHM6Ly9ndXdlbi5qaW5nbmFuLm5ldCI+5Y+k5paHPC9hPjxhIGhyZWY9Imh0dHBzOi8vemlidS5qaW5nbmFuLm5ldCI+6K+45a2QPC9hPjxhIGhyZWY9Imh0dHBzOi8vZ3V3ZW56aS5qaW5nbmFuLm5ldCI+5Y+k5paH5a2XPC9hPjxhIGhyZWY9Imh0dHBzOi8vZ2Vsdi5qaW5nbmFuLm5ldCI+5qC85b6LPC9hPjxhIGhyZWY9Imh0dHBzOi8vc2hhbmd4aS5qaW5nbmFuLm5ldCI+6LWP5p6QPC9hPjxhIGhyZWY9Imh0dHBzOi8vY2hlbmd5dS5qaW5nbmFuLm5ldCI+5oiQ6K+tPC9hPjwvbmF2PjxkaXYgY2xhc3M9InRvcGFjdCI+PGJ1dHRvbiBjbGFzcz0iaWNvbmJ0biBtZW51LWJ0biIgb25jbGljaz0idG9nZ2xlTWVudSgpIj7imLA8L2J1dHRvbj48YnV0dG9uIGNsYXNzPSJpY29uYnRuIHRoZW1lLWJ0biIgb25jbGljaz0idG9nZ2xlVGhlbWUoKSI+4pi+PC9idXR0b24+PC9kaXY+PC9kaXY+CjxkaXYgY2xhc3M9Im1lbnUtcGFuZWwiIGlkPSJtZW51Ij48YSBocmVmPSJodHRwczovL3NoaS5qaW5nbmFuLm5ldCI+6K+XPC9hPjxhIGhyZWY9Imh0dHBzOi8vY2kuamluZ25hbi5uZXQiPuivjTwvYT48YSBocmVmPSJodHRwczovL3F1LmppbmduYW4ubmV0Ij7mm7I8L2E+PGEgaHJlZj0iaHR0cHM6Ly94aWFvc2h1by5qaW5nbmFuLm5ldCI+5bCP6K+0PC9hPjxhIGhyZWY9Imh0dHBzOi8vc2hpc2h1LmppbmduYW4ubmV0Ij7lj7LkuaY8L2E+PGEgaHJlZj0iaHR0cHM6Ly9qaW5nc2h1LmppbmduYW4ubmV0Ij7nu4/kuaY8L2E+PGEgaHJlZj0iaHR0cHM6Ly9ndXdlbi5qaW5nbmFuLm5ldCI+5Y+k5paHPC9hPjxhIGhyZWY9Imh0dHBzOi8vemlidS5qaW5nbmFuLm5ldCI+6K+45a2QPC9hPjxhIGhyZWY9Imh0dHBzOi8vZ3V3ZW56aS5qaW5nbmFuLm5ldCI+5Y+k5paH5a2XPC9hPjxhIGhyZWY9Imh0dHBzOi8vZ2Vsdi5qaW5nbmFuLm5ldCI+5qC85b6LPC9hPjxhIGhyZWY9Imh0dHBzOi8vc2hhbmd4aS5qaW5nbmFuLm5ldCI+6LWP5p6QPC9hPjxhIGhyZWY9Imh0dHBzOi8vY2hlbmd5dS5qaW5nbmFuLm5ldCI+5oiQ6K+tPC9hPjwvZGl2Pgo8bWFpbiBzdHlsZT0ibWF4LXdpZHRoOjEwMDBweDttYXJnaW46MCBhdXRvO3BhZGRpbmc6OTBweCAyMHB4IDgwcHgiPgo8YSBjbGFzcz0iYmFjayIgaHJlZj0iLi4vaW5kZXguaHRtbCI+4oaQIOi/lOWbnuivl+mmlumhtTwvYT4KPGgxIHN0eWxlPSJmb250LXNpemU6MjhweDtmb250LXdlaWdodDo1MDA7bWFyZ2luOjE2cHggMCA4cHgiPuatjOihjMK355W25Lujwrflhbbku5bkvZzogIXvvIgxLzHvvIk8L2gxPgo8cCBzdHlsZT0iY29sb3I6dmFyKC0tbXV0ZWQpO2ZvbnQtc2l6ZToxM3B4O21hcmdpbi1ib3R0b206MjBweCI+NjYg6aaWIMK3IDY2IOadoTwvcD4KPGRpdiBjbGFzcz0iY2FyZCIgc3R5bGU9Im1hcmdpbi1ib3R0b206MTZweCI+PHAgc3R5bGU9ImZvbnQtc2l6ZToxM3B4O2NvbG9yOnZhcigtLW11dGVkKSI+5o+Q56S677ya5oyJIDxiPkN0cmwrRjwvYj4g5Zyo5pys6aG15p+l5om+5YW35L2T5YaF5a65PC9wPjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7mnIjkuK3ooYwg6ZqP54m557q15Y+26LaF5Y+C6LCL6ZW/5qOA5p+l54Ku5YWt5Zui5rih5rGf5L2c5oiYPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7miJrliqHmlL88L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7muKHmsZ/kvZzmiJjlj7flvLrmlLvjgIIK6Iux6Iiw57Sr55+z6Iux44CCCuaxn+S4reaLpuaIkemAhuiIquWGsuOAggrlv6vngq7lgbbovbDpmobjgIIK54Ku5Zui5Y+X5ZG96ZKI6ZSL5bqU77yMCuWLpOingua1i++8jArplIHlrprliY3lsIE8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6YeR57yV5puyIOi0uuOAiuWWhuebpuS5puazlemAieesrOWFrembhuOAi+WIiuihjDwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5pa96K6u5a+5PC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5bey5Yiw57u05pGp5aKD44CCCuiwk+WKn+Wkq+Wkmumhu+iLpue7g++8jArnrJTplIvlnZrlirLjgIIK5Y+Y5YyW6I2J6KGM5YWI5qW35rOV77yMCuS8mOWKo+atpOS4reWFrOWumuOAggrmsYLmsJTnsbvvvIwK5Lq65Lmm5Lik5q2j44CCCjwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7ouI/ojo7ooYwgIOa4uOmgpOWSjOWckueZu+WxsTwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5a2r546E5bi4PC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6auY6Zaj5o6S6Zuy77yMCueOiemXjOWAmuawtOOAggrliY3mnJ3lrq7oi5Hkvp3nhLbmmK/jgIIK55m+5bm06YKj5piT6KaL5Y2H5bmz77yMCuiOq+aGkOmZteiwt+enu+S6uuS4luOAggrmmJPmsLTnhZnov7fvvIwK6KW/5bGx6Zuo5q2i44CCPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuawtOm+jeWQnyAg5ZKM5p2O5bq15Y2X5q245oSf5LqLPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7lravnjoTluLg8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7ljZfmnJ3lub7luqbnuYHoj6/vvIwK6IiI5Lqh57i95Zyo5pac6Zm96KOP44CCCumbnuexoOemruaogu+8jAroh6jmmKXntrrlrrTvvIwK6YO95q246ZC16aiO44CCCuaFn+WTreaWsOS6re+8jArlnI3mo4vos63looXvvIwK56WH5a2Y6KmpPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuWmguaipuS7pCDkuJnovrDmuIXmmI7pl7vpg73kuK3kuovvvIzoh6rmna3oh7PlqbrvvIzmnInmrKLlkbzkuYvmuLjooYzvvIzpgKLmoqbljYnlpJzor508L2gyPjxkaXYgY2xhc3M9Im1ldGEiPueOi+e/vOWlhzwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuWDneWDveS4nOWNjumjjumbqOOAggrllbzooYDpuYPlo7DmraPoi6bjgIIK5L2V5LqL5b+95Zan6ZiX77yMCumch+iAs+WFreihl+mUo+m8k+OAggrml6Dor63jgIIK5peg6K+t44CCCuWQjueskeaWmeW6lOWHneS8q+OAgjwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7jgIrkvZnlvrfms4nor5fpgInjgIvlj5HooYzlvI/mmqjlvrfms4nogZTpmaLmiJDnq4votLrogZQ8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuWImOadvuWxsTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuWMlumbqOa2pOWwmO+8jArnp4vmsLTmlofnq6DosIHnu6flk43vvJsK6bij5rOJ5oyv6ZOO77yMCuaYpemjjue7m+W4kOatpOmHjeW8gOOAgjwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7msLTpvo3lkJ8g6LSI5L2f5Lyv5rC4PC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7lionmlq/lpa48L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7mnbHljZfokKzlj6Tmta7pm7LvvIwK55W25bm06I2J6I2J5oiQ5L6G5Y6744CCCuWkqeaVmeW7neacg++8jArmqL3liY3kuIDnrJHvvIwK5riF54uC5aaC5pWF44CCCualmuWuoueUn+a2r++8jArola3pg47mh7fmirHvvIwK5Y2B5bm05aWHPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPui4j+iOjuihjOmhjOOAiueZvemWgOafs+OAi+S7mOaik+S5i+mamzwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5YqJ5pav5aWuPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6ZCY6Zic5pac6Zm977yMCuenpua3ruWIpea1puOAggrnho/poqjphonmrrroirHnhKHmlbjjgIIK5LiA5b6e6byZ6byT5rih5rGf5L6G77yMCua8q+Wkqee/u+S9nOmpmue0heiInuOAggrnpr/nrqHniK3mmajvvIwK5a2k54eI5aWq5pqu44CCPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuiKmeiTieS7mea0nuihjDwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+6YKx55m75oiQPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6IqZ6JOJ5rGf55WU6IqZ6JOJ5rSe77yMCueQs+Wuq+ajsuacieS4ueeptOmzs+OAggrmsLTmvLHmurblt5bmiJDlpYfop4DvvIwK54+K55Ga55G25rGg5Ly85buj5a+S44CCCuWQm+S4jeimi+W3qOW5lemjm+eAkeaHuOWzreWjge+8jArnkanmvaQ8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5qKF6Iqx5byVICDpm6jkuK3muLjkuIrph4zlj6TplYfvvIzmqYvpoK3lj6TnopHopovov5HkuJbpoYzliLs8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPumCseeZu+aIkDwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuafs+mZsOeooO+8jArmn7Ppoqjmn5TvvIwK6Zuo5rSX576F57mp5aSp5Zyw5bm944CCCuWWmuaYpeeVme+8jArmgJXmmKXnlZnjgIIK5Lq65Zyo55+z5qmL77yMCuepuuatjumAneazoua1geOAggrlvaTpm7Lmm77mmpfkub7lnaToibLvvIw8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6LiP6I6O6KGM6aGM56Kn5bGx6LeL5L+d5q+N5biW5aKo6Lmf55So5YW26aGM6I2J56qX6Kme5Y236Z+7PC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7pgrHnmbvmiJA8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7njonnrKXlraTmqJnvvIwK5riF55yf5Yil6Kq/77yMCuWKq+WhteaVuOihjea1gemiqOWwkeOAggroirHplpPoirHlpJblpKLpm6PmhpHvvIwK5LmF54Sh6ZaR57eS5ZCf6Iqz6I2J44CCCuS4gOe0meeVmeeXle+8jArntKDppqjnm4jmirHvvIw8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5rC06b6N5ZCfPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7pgrHnmbvmiJA8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7kurrplpPlub7luqbmu4TmoZHvvIwK5r2b6b6N55uh5YyW6Z2S5bGx6aqo44CCCuiTrOiQiumjm+mZje+8jArpoqjkvoblpKrlj6TvvIwK57Gf55Sf5aSp5pyr44CCCuaHuOeAkemcj+eFme+8jArmtYHms4nmvLHnjonvvIwK6LOe5b+D6ZuyPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuawtOm+jeWQnyDnmbjmnKrpl4zmmKXmgrzlt7Hlt7M8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuaxqua0izwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPua1t+ajoOW3suauieadsemiqO+8jArkuJbplpPlvp7mraToirPoj7LmrYfjgIIK5q6Y54eI6Zmi6JC977yMCuWxpOmZsOWkqeawo++8jArmv5vmv5vpu4PonbbjgIIK6IiJ6YWS54Sh5b+D77yMCuaLiOiKsembo+eske+8jArnm4Pnm6Tnqbo8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5rC06b6N5ZCfIOiIn+S4reacm+mXizwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5rGq5rSLPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5LyP5Z+O5pqX6Zuo6aOb5L6G77yMCuaflOaineertuWQkemiqOWJjeaKmOOAggrovJXnhZnmvL7nk6bvvIwK5rGf6Ii55oqb5rWq77yMCuaYn+iQjeWft+WIq+OAggrpj73mn5PljbHmrITvvIwK5a2k54eI572p5oiR77yMCuWGt+aEgeWmgjwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7msLTpvo3lkJ8g5LmL56a+5pyo77yM5a6/5aSn6buR5rmW5rCI5bizPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7msarmtIs8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7pm6rls7DmrLLnoLTmlpzpmb3vvIwK5aSp6aKo5o2y56iX5re75bKR5a+C44CCCuWxseaHuOmmrOW+ke+8jArpnJ7mua7pnJzmqLnvvIwK5aSc5rCb5pqX57mU44CCCuawiOijueeHiOW+ru+8jArniJDnhY7lpKLlhrfvvIwK5oGN5LmY6JmbPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPue/oOaok+WQnzwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5rGq5rSLPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6KGj5b2x5oaR6LuS77yMCuaJtueHiOmWsemPoe+8jArmuIXovJ3lhrfnhafkvZXkuJbjgIIK6Zyc6KGX5rWB6ISG6JGJ77yMCuaSsuWNseWjgee0m+e0m+mjm+efouOAggrnp4vprYLpgY7pqI7jgIIK5pu05pGY5Y+W6buD6Iqx77yMCuepujwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7lm5vooYzku5PlupM8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9leS4uuawkTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPueZvuWkq+S5i+eJue+8jArkvZXotY7ku6XouqvvvIwK5pyA6ZKm5a2k5bKb5bGv5biI77yMCui+g+eUsOaoquS6lOeZvuWjq+WwpOeDiO+8mwrkuIfkvJfkuIDlv4PvvIwK5oqr6Z2h5omA5ZCR77yMCuiOq+mBk+mHkeeTr+WujOeSp++8jAo8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5b+15aW05ayMIOWkp+iYh+WJjemBiui1pOWjgeS5i+WkleWtpOmjm+mbsumkqOWQn+iBmjwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+6YK15p6XPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6IiJ6aCt5LuK5Y+k77yMCuaYr+S9leS6uumBuuaIke+8jArog7jkuK3pm7LnianjgIIK5oGN6KaL55W25pmC6aKo6Zyy5LiL77yMCuS4gOiIuOS5mOa/pOWmguiRieOAggrntKDprYTmtYHnqbrvvIwK5riF5bCK5Zyo5omL77yMCuWFq+ihqDwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7nkZ7pvpnlkJ8g6YeN6YGO5p2x5rmW77yM55So5riF55yf6Z+15Lim5YCa5Zub6IGyPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7pgrXmnpc8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7plbfloKTot6/jgIIK5Yed5bCN5oCo6I2J6Yqc54+g77yMCuWApueFmeexoOaoueOAggrov47lrrXon77prYTlvq7ojKvvvIwK6IiK5pmC5L+K6LOe77yMCumDveatuOeUmuiZleOAggrmgoTlu7bkvYfjgIIK6YKE6KiY6Zyy6I236aaZ6KOPPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuaxn+WfjuWtkCDop4HmuIXlkJ/lhYTkuIPlvovigJzkuLrlsbHopb/pu5HnoJbnqpHmrbvpmr7nq6Xlt6Xoh7Tlk4DigJzlj4rphY3lm77mhJ/popg8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPumhvuaVj+eHlTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuaXoOaDhemjjumbqOiQvemdkuaihe+8jArmnIDloKrmgrLvvIwK6YCd6Iqz6I+y44CCCumDvemBk+W/g+S8pO+8jArpm7bokL3mnKrnn6Xml7bjgIIK5py15py16KGA55eV5qGD5p2O6Imz77yMCueUn+S4juatu++8jAroi6XlsJjms6XjgII8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6LiP6I6O6KGMICDmn7PlpoLmmK/or57ovrDkuInnmb7kuZ3ljYHlkajlubTmhJ/popg8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPumhvuaVj+eHlTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuWNgemHjOmdkuWxse+8jArkuIPmuqrmtYHmsLTvvIwK5b+95p2l5LiA5Y+25omB6Iif5a2Q44CCCuibvuecieWEkuWjq+aBgemjjua1ge+8jArlvKblkKznu7/nu67mloflkJvphonjgIIK6Lqr5Ly85p2o6Iqx77yMCuW/g+WmguWvkuiViu+8jDwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7lhavlo7DnlJjlt54gIOmimOiigeaxn+WFiOeUn+mVv+WNt+WxseawtOWbvuOAiueni+axn+WQn+OAizwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+6aG+5pWP54eVPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+55yL56eL5bGx5Y2D5Y+g5bC96Zyc57qi77yMCui/nOWzsOWNt+S6kea2m+OAggrmnInovbvoiJ/pl7Lms4rvvIwK6aqa5Lq66Zeu5rih77yMCuaVsOabsua4heeuq+OAggrkuIfosaHnmobmnaXnnLzlupXvvIwK5LiU5b6F5ZC+5oyl5q+r44CCPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPui4j+iOjuihjCDor7vmmabnqpfor5for43mhJ/ogIzloavor43kuIDmm7Lku6XotaA8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPumhvuaVj+eHlTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuerueWkluaihei+ue+8jArkupHnq6/moqbph4zvvIwK6ZiR54+K54Gv54Gr5L6d56iA5piv44CCCuS4nOmjjuaJi+aaluaPoeWGsOWvku+8jArmuKnmn5Tor63lr7nmuIXnp4vkvaDjgIIK5b+n5Zac6LCB55+l77yMCuW/g+W8puaIkeeQhu+8jDwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7msLTpvo3lkJ8g5Lq65pel55m75aSn5piO5a+65bmz5bGx5aCCPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7pjKLkuYvmsZ88L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7msLTpm7LpgaDluLblsbHlrrnvvIwK5aSp5YiG5rGf5b2x5bmz5pa85qq744CCCua5luWxseizk+S4u++8jArkuIDmna/mrLLphbnvvIwK5a+S5rOi5r655r6544CCCuael+ihqOaYjumHke+8jAroiJ/nl5XntIbntqDvvIwK5q246bSJ5pW4PC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPum3k+m0o+WkqSAg6I+v6JeP5bGx6KGMPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7mnY7mmKDmlow8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7mlJzkvrbkvoblsIvojYnmnKjphLDvvIwK5ru/6ZmC6JSs5p6c56u25aSp55ye44CCCueni+mCiuW+keS7hOS6uui5pOe9le+8jArlobXlpJbmnpfmt7Hps6Xoqp7poLvjgIIK5bGx5pyJ6LGB77yMCuawtOeEoee0i+OAggrooYzooYzli7jlrqI8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5ru/5bqt6IqzIOS5meacquepgOmbqO+8jOiIh+iruOaci+acieaYjuaciOWxseS5i+ihjO+8jOaYr+WknOWwj+mjsue0hOWvhOatpOiqvzwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5p2O5pig5paMPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6YeM5be354eI5bm977yMCuaok+iHuuatjOmase+8jArmuIXlrrXntqDon7vpm6LnrbXjgIIK6ZaS5ZCf5bCP55ue77yMCua3keawo+a8q+eIkOmCiuOAggrljbvllY/lt5blu4rnoqfltoLvvIwK5piO5pyI5LiL77yMCuW5vuioseaEgeeFmTwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7otaDmtZnmsZ/lkJ/ovrnml6Dnv7zpuJ/lvKDmtbfnh5XlpbPlj7I8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuiLj+S/ijwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuiuuuaJjeWcqOaWreiCoOa8seeOieS5i+mXtO+8jArlj6rlvKDnvZfmnY7lpoHmoYPlqpLvvIwK5L2G5auB5LiO5ZSQ6K+X5rGJ6LWL77yMCuiqk+a1t+ebn+Wxse+8jArnj6DogZTnkqflkIjvvIwK5Y+M6aOe5LyR6YGT6bif5peg57+877ybCjwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7mk43om4fooYw8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuW8oOaWh+iDnDwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuaYiuWkqeS4jeWQiuS6uumXtOiLpu+8jArkuZ3lt57kvZXmiYDop4HmsaTmrabjgIIK5Lic6Zeo56m656eN5LqU6Imy55Oc77yMCumCo+WPiuilv+axn+aTjeibh+iInuOAggrmk43om4foiJ7vvIwK6ZOc5bGx5a+M44CCCuW3jeW3jemYv+mYgTwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7msLTpvpnlkJ8g5Lyv54uQ5biI5byf5bKB5pyr6L+U5Lmh6L+H6YeR6Zm15L2Z5LiN6IO95YCZ55WZ5q2k6ZiV6L+f5LmLPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7lvKDmlofog5w8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7lpKnmtq/lraPlrZDlvZLmnaXvvIwK5L6d56iA6K6k5b6X6YeR6Zm15LmI44CCCue7g+a5luS+neaXp++8jArokovlsbHml6DmgZnvvIwK5Y+w5Z+O5rex6ZSB44CCCumjjumbquWNl+acne+8jArokKfmnaHmlYXlnpLvvIwK6buE5piP54GvPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuaxn+aiheW8leS4pOinozwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5byg5paH6IOcPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5Y675bm05pu+5o6i6Zuq5Lit5qKF44CCCuS4h+agquW8gOOAggrmlYXkurrmnaXjgIIK5bCk6LWP5LiA5p6d5riF57ud5YCa5Lqt5Y+w44CCCuS7iuWygei9u+WwhuiKs+S/oeivr++8jArkuKTkuInnurjvvIwK6ZSm5Lmm5a+E77yMCuiDvTwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7msZ/mooXlvJXkuKTop6M8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuW8oOaWh+iDnDwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuS4juWQm+aciee6puiuouWvkuaiheOAggrpm6rkuK3lvIDjgIIK5Yeg5pe25p2l44CCCumaj+aIkea8q+Wxsea4uOmBjeWFseeZu+WPsOOAggrkuIDlpJzmnIjmmI7lhYnkvLzmtbfvvIwK6YCS6YeR55uP77yMCuWQrOeOieesm++8jArljbQ8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5aSq6KGM5rC06ZWHPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7njovmtbfkuq48L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7lk4HphZLmtIzms4npppnvvIwK55yL5aSp6auY5LqR5reh77yMCuS4h+S4iOixquaDhemjnuaYk+awtO+8mwrkuZDkurrmt7PlnLDmnLTvvIwK56WI5Zu95rOw5rCR5a6J77yMCuWNg+W5tOWlveaipui9veS5oeaEgeOAgjwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7kurrnlJ/lpKnlnLDpl7TvvIzlv73lpoLov5zooYzlrqI8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuWQtOW7uuS8nzwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuW+gem4v+S4lueVjO+8mwrotbDpqaznlJ/mtq/jgII8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6aKY5Zub6KGM5LuT5bqTPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7nvKrml63kuJw8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7ku5PlupPmnKzml6DmrorvvIwK5L2G5YWr55m+55S35YS/55So5ZG977yMCuWtpOWym+ihgOa1ru+8jArpnZLlj7LkuLrkuYvpkqTmr4XprYTvvJsK5LiI5aSr55yf5pyJ56eN77yMCui1tOWbm+ihjOatu+WcsOaJm+aXl++8jArljYPnp4vmsJQ8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6aKY4oCc5Lq655Sf5aSp5Zyw6Ze077yM5b+95aaC6L+c6KGM5a6i4oCdPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZXmiJjlhps8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7ll5/mnJ3mmq7pnJzok6zlgI/lsJTvvIwK55m+5bm05bm75qKm6YaS6LCB77yfCuWkqeWcsOicieido+aCsuWvhOWvk++8mwrlj7nouYnot47lsJjnp5XnurfnhLbvvIwK5L2V5pel5omB6Iif6L295oiR77yMCuaxn+a5luWlkemYlOmSk+eDn+azojwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7popjotaDmma/ooYzkuabpmaI8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuW0lOmysjwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuWkp+mBk+aXoOeWhu+8jArmgp/pgZPljbPnlLHlh6HlhaXlnKPvvJsK5pmv6KGM5pyJ5Y+s77yMCui3teihjOW/heaDoOW3seWPiuS6uuOAgjwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7popjlvJXkupHpmIE8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuWGr+S6ieiJszwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuaWl+aLsea1geS4ue+8jArpo57mqpDooZTnoqfvvIwK5oS/5pyJ5LiA55m777yMCumaj+S6keebtOi2iumdkumchOS4iu+8mwrlo6voh6Pov5zpm4bvvIwK6K+N6LWL55u46YWs77yMCuWunOW9k+WFsei1j++8jArkuI7mpZrlkIzovonlpKk8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5rC06b6Z5ZCfIOW3seS4keS4iuWFg+WSj+aiheaBreelneibsOW4iOW5tuaZpueql+WFiOeUn+iAhuWvvzwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5YiY5LqR6IqzPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+57u/562g6YGl5LiK54G15bOw77yMCue7m+e7oemmmeWZgOWvkueDn+e/oOOAggrlpJTlhazmrYzotYvvvIwK55mv5LuZ6aSQ6Zuq77yMCua1heecoOS6keiiq+OAggrnibnlnLDng5jmmbTvvIwK5p+z6L65576e6KeB77yMCui/h+m4v+WjsDwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7ouI/ojo7ooYwg5aSc5a6/5oCA5p+U5YWr5a6d5aCCPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7liJjkupHoirM8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7mnIjmtbjmvoTmuqrvvIwK5p6X5pGH6JaE5pma44CCCuasouetteaVo+WwveWvkuS+teWNiuOAggrlrqLmgJ3ml6Dor63lnZDnga/lrrXvvIwK5aKZ6Zi05Y+I5ruh5qKo6Iqx54mH44CCCuiAgeWRs+WFvOaAgO+8jArnuqTokbHmkKbnrqHjgII8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+57+g5qW85ZCfIOi+m+WNr+WvhOaAgOaiheWFruiLpTwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5YiY5LqR6IqzPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+54ao57uD5rWB57qi77yMCuais+e7pueCueeip++8jArojrrlo7DohbvmtqjmmKXnu6rjgIIK5q2M57+76KGj5LiK6Zuq77yMCuiusOW4mOeulOaWnOabm+ebiOe8leOAggrms6XmtoLpuL/ljrvjgIIK5q2j55+t562W5re55b6K77yMCuWboDwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7ooYzpppnlrZAg6b6Z6L+b5rqqPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7liJjkupHoirM8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7kuIDlvoTkuJvnr4HvvIwK57+g5YWl5rqq5YWJ44CCCui4j+mdkuefs+OAgQrov5jov4fpo57mooHjgIIK5ZCK5qW855uY5bOZ77yMCuiOuuivrei9qeeql+OAggrlr7nms4novrnkurrvvIwK56aF5Lit5aKD77yMCumYtuWJjeiKs+OAgjwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7lr5LmsZ/lkJ/Ct+WknOWuv+ebkOWfjua1t+eVlOafkOiIn+S4rTwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5Yav5rC45YabPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5rKn5rOi5rWp5rWp77yMCuWAqeS9leS6uu+8jArph43pl67puKXnm5/jgIIK5Lu76Zyy5rm/6JaE6KWf77yMCumcnOS+teefremsk++8jArkuLrosIHosarmsJTnurXmqKrjgIIK5Y+I5piv5Y2D5bGx6JC95pyo77yMCue/oOa+nOWGt+mVvzwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7jgIrororms5XooYzjgIvngrroiqXkvozlhYjnlJ/miYvmkbnmsZ/lsbHmlKzli53llZrkvZzkuKbluo88L2gyPjxkaXYgY2xhc3M9Im1ldGEiPumZs+iIiOatpjwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuaVheS6uuaQluabs+S+hu+8jArnva7phZLngrrnmbvoh7rjgIIK5oWO6I6r6auY6IGy6Kqe77yMCuaBkOmpmumiqOawo+mWi+OAggrpgKDmrKHllY/lkJvkvZXpgb3niL7vvIwK5oGN55aR5Ye66JmV5oy+6Zuy6Zu344CCCuaRtuihjOebtOS4ijwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7msLTpvo3lkJ88L2gyPjxkaXYgY2xhc3M9Im1ldGEiPumZs+iIiOatpjwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuern+iqsOaPrum6iOadseS+hu+8jArljbvmlZnmtYHovYnmsZ/muZbkuYXjgIIK6KiY54y25YK+6JOL77yMCui+seWegumdkuecvO+8jAroqrzlkIzluKvlj4vjgIIK6I6r6YCG6KuW5Lqk77yMCuWNgeW5tOmBjumame+8jArkuY3pqZrlm548L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6bmK6LiP5p6dIOmCleW4gumAgeaYpe+8jCDlsaHmrLLmuLjlkIjmtabvvIwg5pyq5p6c6KGM44CCIOeZvuaXoOiBiui1lu+8jDwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+6ZmI6L+p5YasPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5L2c6Zuo5L2c6Zu35LiJ5pyI5pqu44CCCuaYpeWOu+WMhuWMhu+8jArpm7bokL3nuqLnuYHolZfjgIIK6YKV5rC05pac6Ziz6aOe6bif5rih77yMCua5v+S6keWeguWkhOWkqea2r+i3r+OAggrliJ3mnI3liJ3lv4Ppg73mnKrotJ/jgIIK5L2VPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPum5iui4j+aenSDpgpXluILpgIHmmKXvvIwg5bGh5qyy5ri45ZCI5rWm77yMIOacquaenOihjOOAgiDnmb7ml6DogYrotZbvvIw8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPumZiOi/qeWGrDwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPumZjOS4iuiKseW8gOatjOe8k+e8k+OAggrmiJHpqazombrpmqTvvIwK5bqU5piv5b2S5pe25pma44CCCuWlvee6pui/n+adpea1keW3suaDr++8jArljZfmup/pl7LnnIvmmKXkupHlsZXjgIIK6IuN54uX55m96KGj57uI5piT5pWj44CCCuavlTwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7ljZflsbHnq7nmtbfooYw8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPualiumbqueqlzwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuS6uuS4jeimi+S4g+izoumase+8jArps7PkuI3ogZ7pq5jlsqHps7TjgIIK6JCs55Wd6aKo56+B5YuV56yZ57Gf77yMCua7v+Wxseepuue/oOiLpeeCuuaDhe+8nwrnqJrnrY3kvLzpvo3on4TlsqnpupPvvIwK5pOY5Zyf57Sb57Sb5Zac6Zuo6LazPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPumsu+atjOihjDwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5qWK6Zuq56qXPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5pyd6ay75q2M77yMCumsu+atjOWcqOWfjuWNl++8mwrmmq7prLvmrYzvvIwK6ay75q2M5Zyo5Z+O5YyX44CCCuS4ieacneS4ieaarumAgeaXpeaciO+8jArln47ljZfln47ljJfnhKHkurrorZjjgIIK5oiR5ZCR57SF5aG15rex6JmV6KGM77yMPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuajl+aoueihjDwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5qWK6Zuq56qXPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5LiJ5Y2B5bm05YmN5bCa54Sh5oiR77yMCumtgei7gOWHnOWHnOeri+W6reS4reOAggrpoqjlio3pnJzliIDliYrlh7rltKLltrjli6LvvIwK5Y2D5p6d6JCs5p+v5L2c6Jmv6b6N44CCCuaYpeeboeiKseeZvOWtsOiDveimuu+8jArpjq7ml6Xpppk8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6aeV6LuK6KGMPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7mpYrpm6rnqpc8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7lmIDlmIDlmIDvvIwK5Zea5Zea5Zea44CCCuS4jeiBnumztOesm+iBsu+8jArkvYbopovnqJrnq6XlkbzjgIIK6Zi/55Sl5LiJ5Zub6b2h77yMCuewt+WklumnleWwj+i7iuOAggrlsI/ou4rlpoLmjozlpKfvvIwK6ama5aG16YGO5Lmd6KGiPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuawtOm+jeWQnyDpoYzjgIrnoqflsbHmqILlupzjgIs8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPualiumbqueqlzwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuaZmuiKs+S4gOS+i+mDveS8ke+8jArnnLznqb/kvp3oiIrmqavlubPmpZrjgIIK5ru/5bqt6KaG57+g77yMCuaAjuWgquWVvOm0gu+8jArkuIDogbLogbLoi6bjgIIK5pWF5ZyL6aKo54WZ77yMCumdkuWxseWWrOacqO+8jArmgKjprYLoqrA8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6LiP6I6O6KGMIOWvkuafszwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5qWK6Zuq56qXPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6ZqU5bK454WZ5Yal77yMCua2teazouaciOa5p++8jArmsZ/lpKnmvKDmvKDlr5Lkvobph43jgIIK5pyA5oaQ54Sh5Zyw5Y+v6JeP6bSJ77yMCuS6lOabtOmpmuW+ueWNl+aeneWkouOAggrpgaDmuJrkvY7ov7fvvIwK5bGk6Zmw5r6S5rSe77yMPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuawtOm+jeWQnyDpnZbmuK88L2gyPjxkaXYgY2xhc3M9Im1ldGEiPualiumbqueqlzwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuiWsOmiqOWQuea3uuiYhuaxn++8jArnm6Tom4flsI/lt7fnqb/mt7HnqojjgIIK5pyx5qiT5p6V5rC077yMCumdkuaXl+aPm+S4lu+8jArpj6HkuK3po5vmo7njgIIK5bK46Y6W5Y2x5qqj77yMCuaymeayieaWt+aIn++8jArot7PprZrnv7s8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5rC06b6N5ZCfPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7mpYrpm6rnqpc8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7liKXkvobph43opovomIbmsZ/vvIwK57ag55eV5ryy5bK45ra16Zuy5Y6744CCCue/u+mjm+W5vum7nu+8jArnm5/pt5fmrLLkuIvvvIwK6aWS6ama56yR6Kqe44CCCui3r+WFpee+iuiFuO+8jArmn7Pol4/kurrlvbHvvIwK5bCP5qmL5pacPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuihjOmbquWxseW2gjwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5p2O5rK75LqRPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6Lqr5YeM57ud6aG277yMCuefs+S4iuaVsOa1geS6ke+8jArkuIDmnLXvvIwK5LqM5py177yMCuS4ieacte+8mwroioLkvJrmuIXnp4vvvIwK5p2+6Ze05ZCs546J57GB77yMCueZvuWjsO+8nwrljYPlo7DvvJ8K5LiH5aOw44CCPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuWbm+ihjOS7k+W6kzwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+55m95Zu95oiQPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6K6455Sw5qiq5LqU55m+5aOr6YeN55Sf77yMCuWtpOWym+WtpOW4iO+8jArkuLnlv4PnoqfooYDmnYDkvZXng4jvvJsK6Iul5q2m56mG5LiA5Y2D5bm05pyq5q2777yMCuWmguWxseWmguWys++8jArpk4HpqqjpkqLnrYvmkrzkuI3og73jgII8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5Zub6KGM5LuT5bqTPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kuIflroflv6A8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7og4zln47lgJ/kuIDkuY7vvIwK5Y+k5p2l55Sw5qiq5bKb5q6J6b2Q6ZKT6bG85bGx5q275a6L77ybCuaJvOiFleWGjeS4ieiAhe+8jArlpKflk63kuIPljYHnp4vms6PooYDlhavnmb7lo6vlsL3lv6DjgII8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5Zub6KGM5LuT5bqTPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7pmYjotoXov4E8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7otJ/kuIDpmoXogIzlrojlhajoioLvvIwK5Zyo5piU6ZW/5rGf5aS077yMCuS6juS7iumVv+axn+Wwvu+8mwrliZbogp3og4bmg5/mjL3kub7lnaTvvIwK5piC5oms5Zub55m+5aOr77yMCuWjrueDiOWFq+WNg+eni+OAgjwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7ooYzot6/mmJM8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuavm+mAsuedvzwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuWNl+S6uueEoeaBkuS4jeWPr+S7peeCuuW3q+eCuumGq+OAggrljJfkurrmnInmgYblj6/ku6XngrrjgIIK6KW/5Lq654Sh5oGS5Y+v5Lul54K644CCCuadseS6uuacieaBhuS4jeWPr+S7peeCuuW3q+eCuumGq+OAggrmiJHmrLLooYzkuYvnpZblr5I8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6Zq06KW/6KGMPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7mr5vpgLLnnb88L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7nm7TljJfpoqjnhZnlh7roiIrkuqzjgIIK5aSn6I2S5LmL6KW/6YCQ5pel6KGM44CCCuWFq+mnv+S5heaBr+azieS4i+Wcn++8jArojILpmbXoobDojYnntYLnhKHmg4XjgIIK5Z6C5qWK5Y2B5LiI6Y6W5aSp6Z2S44CCCua2h+awtOWNg+W5tOa/gTwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7ouI/ojo7ooYwg6YGO5q2m5aSnPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7mr5vpgLLnnb88L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7pq5jmn7PnuIjntbLvvIwK5ZyT6I2354CJ6Zyy44CCCumbmea5luapi+eVlOm0ieWvkuiZleOAggrnhZnomL/ogq/ngrrlr4TmooXmnp3vvIwK6JOu5b+D5Y276KKr56eL6aKo6Kqk44CCCuesm+S4iuWxpOaok++8jArmmJ/msonmm4nmuKHjgII8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6YeH57ag5ZCfIOipoOe2oOaihTwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5q+b6YCy552/PC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5aSi6ICB5ZCz6Zm96J2277yMCuaeleeip+aouemsouijiuaZtOe1suOAggrmoqjpm7Lnta7mnIjvvIwK5ria6J6654OY6bub77yMCuiLlOamreapq+aeneOAggrpmpTlorvmh4nmnInmhI/vvIwK5qiT56m66Y6W5Ya36aaZ5aSV5LiL5YmN5rGgPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPueRnum+jeWQnyDph43kupQ8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuavm+mAsuedvzwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPueAm+a0sua4oeOAggrniK3oqqrnmb7oiLjljYPmqYjvvIwK57mh5peX5pac56ua44CCCuelnum+jemjm+ayq+WZtOePoO+8jArngo7okrjmsrjmtbfvvIwK6YeN6buO5Lqi5oCS44CCCuabtOihjOmbqOOAggrplovnvbfogIXnlaroirHkv6E8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5paw6ZuB6YGO5aad5qiTIOWMl+ihjDwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5q+b6YCy552/PC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5aSn6YeO6b6N6J+E77yMCui/veWkouaYlOa4uO+8jArooYzpm7LooYzpm6jnqbrlsbHjgIIK6ZeK5rGf5rKJ5rWq77yMCueMtuWWmue3iuW+geW4huOAggrplbfmrYzmlYXlio3pnJzoj6/ogIHvvIwK5LqL5riF6YGK6L6t6Zec5Lqm5rWp54S2PC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPui0uuesrOS6jOWxiuWFqOWbvemdkuW5tOivl+ivjealueiBlOWutuiuuuWdm+WcqOa4neS4vuihjDwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+6JSh6IGqPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6bih5aOw5rWu5pyI55m977yMCuS8q+S4gOalvOeni+mbqOWYiemZte+8jAropZ/mirHpm4TlvIDosJDmrL7mm7LvvJsK6b6Z6ZqQ5o6l5aSp6Z2S77yMCuaJmOWHoOmBk+aYpemjjuivjeeslO+8jArmsZ/lsbHnnJ/kuI3otJ/miY3kurrjgII8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5a+E54us6KGM6ICFPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7lvKDmtIs8L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7ku7vmnaXkuYvlvoDkuYvvvIwK5b6X5Lmf5aSx5Lmf44CCCuS8pOW/g+WkhOacrOWwmOWvsOi/h+Wuou+8jArmm7TpgqPloKrnm5voobDnv7DloqjvvIwK57+76KaG5Lq65oOF77yMCuW+kueVmeaAkuWPkeWGsuWGoOOAggrmgajkuI3lvpfmj708L2Rpdj48L2Rpdj48L21haW4+Cjxmb290ZXIgY2xhc3M9ImZvb3RlciI+PGRpdiBjbGFzcz0ic2VhbC1zbSI+6I2GPC9kaXY+PGRpdj7ojYbljZfmnZ7mopMgwrcg6K+X5YiG56uZPC9kaXY+PGRpdiBjbGFzcz0ibGlua3MiPjxhIGhyZWY9Imh0dHBzOi8vamluZ25hbi5uZXQiPuS4u+ermTwvYT48YSBocmVmPSIuLi9pbmRleC5odG1sIj7mnKznq5npppbpobU8L2E+PC9kaXY+PGRpdiBjbGFzcz0iaG9uZXN0Ij7mlbDmja7mnaXoh6rlvIDmlL7mnaXmupAgwrcg5pyq6YCQ5a2X5qC45a+55Y6f5YW4IMK3IOmhteWGheafpeaJvueUqCBDdHJsK0Y8L2Rpdj48L2Zvb3Rlcj4KPGRpdiBjbGFzcz0iYm90dG9tLW5hdiI+PGEgaHJlZj0iaHR0cHM6Ly9zaGkuamluZ25hbi5uZXQiPjxzcGFuIGNsYXNzPSJpY28iPuKXhzwvc3Bhbj7or5c8L2E+PGEgaHJlZj0iaHR0cHM6Ly9jaS5qaW5nbmFuLm5ldCI+PHNwYW4gY2xhc3M9ImljbyI+4peHPC9zcGFuPuivjTwvYT48YSBocmVmPSJodHRwczovL3F1LmppbmduYW4ubmV0Ij48c3BhbiBjbGFzcz0iaWNvIj7il4c8L3NwYW4+5puyPC9hPjxhIGhyZWY9Imh0dHBzOi8veGlhb3NodW8uamluZ25hbi5uZXQiPjxzcGFuIGNsYXNzPSJpY28iPuKXhzwvc3Bhbj7lsI/or7Q8L2E+PGEgaHJlZj0iaHR0cHM6Ly9zaGlzaHUuamluZ25hbi5uZXQiPjxzcGFuIGNsYXNzPSJpY28iPuKXhzwvc3Bhbj7lj7LkuaY8L2E+PGEgaHJlZj0iaHR0cHM6Ly9qaW5nc2h1LmppbmduYW4ubmV0Ij48c3BhbiBjbGFzcz0iaWNvIj7il4c8L3NwYW4+57uP5LmmPC9hPjxhIGhyZWY9Imh0dHBzOi8vZ3V3ZW4uamluZ25hbi5uZXQiPjxzcGFuIGNsYXNzPSJpY28iPuKXhzwvc3Bhbj7lj6Tmloc8L2E+PGEgaHJlZj0iaHR0cHM6Ly96aWJ1LmppbmduYW4ubmV0Ij48c3BhbiBjbGFzcz0iaWNvIj7il4c8L3NwYW4+6K+45a2QPC9hPjxhIGhyZWY9Imh0dHBzOi8vZ3V3ZW56aS5qaW5nbmFuLm5ldCI+PHNwYW4gY2xhc3M9ImljbyI+4peHPC9zcGFuPuWPpOaWh+WtlzwvYT48YSBocmVmPSJodHRwczovL2dlbHYuamluZ25hbi5uZXQiPjxzcGFuIGNsYXNzPSJpY28iPuKXhzwvc3Bhbj7moLzlvos8L2E+PC9kaXY+PHNjcmlwdCBzcmM9Ii4uL3NpdGUtZXh0cmEuanMiPjwvc2NyaXB0PjwvYm9keT48L2h0bWw+
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>歌行·當代·其他作者（1/1） - 诗 - 荆南杞梓</title><link rel="stylesheet" href="https://jingnan.net/assets/ink.css"><script>(function(){var t=localStorage.getItem('jnnz-theme')||'light';document.documentElement.setAttribute('data-theme',t)})();
+function toggleTheme(){var c=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',c);localStorage.setItem('jnnz-theme',c);document.querySelectorAll('.theme-btn').forEach(function(b){b.textContent=c==='dark'?'☀':'☾'})}
+function toggleMenu(){var m=document.getElementById('menu');m.classList.toggle('open')}</script><link rel="stylesheet" href="../site-extra.css"></head><body>
+<div class="topbar"><a class="brand" href="../index.html"><span class="stamp">荆</span>荆南杞梓<small>诗</small></a><nav class="topnav"><a href="https://shi.jingnan.net">诗</a><a href="https://ci.jingnan.net">词</a><a href="https://qu.jingnan.net">曲</a><a href="https://xiaoshuo.jingnan.net">小说</a><a href="https://shishu.jingnan.net">史书</a><a href="https://jingshu.jingnan.net">经书</a><a href="https://guwen.jingnan.net">古文</a><a href="https://zibu.jingnan.net">诸子</a><a href="https://guwenzi.jingnan.net">古文字</a><a href="https://gelv.jingnan.net">格律</a><a href="https://shangxi.jingnan.net">赏析</a><a href="https://chengyu.jingnan.net">成语</a></nav><div class="topact"><button class="iconbtn menu-btn" onclick="toggleMenu()">☰</button><button class="iconbtn theme-btn" onclick="toggleTheme()">☾</button></div></div>
+<div class="menu-panel" id="menu"><a href="https://shi.jingnan.net">诗</a><a href="https://ci.jingnan.net">词</a><a href="https://qu.jingnan.net">曲</a><a href="https://xiaoshuo.jingnan.net">小说</a><a href="https://shishu.jingnan.net">史书</a><a href="https://jingshu.jingnan.net">经书</a><a href="https://guwen.jingnan.net">古文</a><a href="https://zibu.jingnan.net">诸子</a><a href="https://guwenzi.jingnan.net">古文字</a><a href="https://gelv.jingnan.net">格律</a><a href="https://shangxi.jingnan.net">赏析</a><a href="https://chengyu.jingnan.net">成语</a></div>
+<main style="max-width:1000px;margin:0 auto;padding:90px 20px 80px">
+<a class="back" href="../index.html">← 返回诗首页</a>
+<h1 style="font-size:28px;font-weight:500;margin:16px 0 8px">歌行·當代·其他作者（1/1）</h1>
+<p style="color:var(--muted);font-size:13px;margin-bottom:20px">66 首 · 66 条</p>
+<div class="card" style="margin-bottom:16px"><p style="font-size:13px;color:var(--muted)">提示：按 <b>Ctrl+F</b> 在本页查找具体内容</p></div><div class="item"><h2>月中行 随特纵叶超参谋长检查炮六团渡江作战</h2><div class="meta">戚务政</div><div class="content">渡江作战号强攻。
+英舰紫石英。
+江中拦我逆航冲。
+快炮偶轰隆。
+炮团受命针锋应，
+勤观测，
+锁定前封</div></div><div class="item"><h2>金缕曲 贺《喆盦书法选第六集》刊行</h2><div class="meta">施议对</div><div class="content">已到维摩境。
+谓功夫多须苦练，
+笔锋坚劲。
+变化草行先楷法，
+优劣此中公定。
+求气类，
+人书两正。
+</div></div><div class="item"><h2>踏莎行  游頤和園登山</h2><div class="meta">孫玄常</div><div class="content">高閣排雲，
+玉闌倚水。
+前朝宮苑依然是。
+百年那易見升平，
+莫憐陵谷移人世。
+易水煙迷，
+西山雨止。</div></div><div class="item"><h2>水龍吟  和李庵南歸感事</h2><div class="meta">孫玄常</div><div class="content">南朝幾度繁華，
+興亡總在斜陽裏。
+雞籠禮樂，
+臨春綺宴，
+都歸鐵騎。
+慟哭新亭，
+圍棋賭墅，
+祇存詩</div></div><div class="item"><h2>如梦令 丙辰清明闻都中事，自杭至婺，有欢呼之游行，逢梦卉夜话</h2><div class="meta">王翼奇</div><div class="content">僝僽东华风雨。
+啼血鹃声正苦。
+何事忽喧阗，
+震耳六街锣鼓。
+无语。
+无语。
+后笑料应凝伫。</div></div><div class="item"><h2>《余德泉诗选》发行式暨德泉联院成立贺联</h2><div class="meta">刘松山</div><div class="content">化雨涤尘，
+秋水文章谁继响；
+鸣泉振铎，
+春风绛帐此重开。</div></div><div class="item"><h2>水龍吟 贈佟伯永</h2><div class="meta">劉斯奮</div><div class="content">東南萬古浮雲，
+當年草草成來去。
+天教廝會，
+樽前一笑，
+清狂如故。
+楚客生涯，
+蕭郎懷抱，
+十年奇</div></div><div class="item"><h2>踏莎行題《白門柳》付梓之際</h2><div class="meta">劉斯奮</div><div class="content">鐘阜斜陽，
+秦淮別浦。
+熏風醉殺花無數。
+一從鼙鼓渡江來，
+漫天翻作驚紅舞。
+禿管爭晨，
+孤燈奪暮。</div></div><div class="item"><h2>芙蓉仙洞行</h2><div class="meta">邱登成</div><div class="content">芙蓉江畔芙蓉洞，
+琳宫棲有丹穴鳳。
+水漱溶巖成奇觀，
+珊瑚瑶池似廣寒。
+君不見巨幕飛瀑懸峭壁，
+瑩潤</div></div><div class="item"><h2>梅花引  雨中游上里古镇，橋頭古碑見近世題刻</h2><div class="meta">邱登成</div><div class="content">柳陰稠，
+柳風柔，
+雨洗羅繩天地幽。
+喚春留，
+怕春留。
+人在石橋，
+空歎逝波流。
+彤雲曾暗乾坤色，</div></div><div class="item"><h2>踏莎行題碧山跋保母帖墨蹟用其題草窗詞卷韻</h2><div class="meta">邱登成</div><div class="content">玉笥孤標，
+清真別調，
+劫塵數衍流風少。
+花間花外夢難憑，
+久無閑緒吟芳草。
+一紙留痕，
+素馨盈抱，</div></div><div class="item"><h2>水龍吟</h2><div class="meta">邱登成</div><div class="content">人間幾度滄桑，
+潛龍盡化青山骨。
+蓬萊飛降，
+風來太古，
+籟生天末。
+懸瀑霏煙，
+流泉漱玉，
+賞心雲</div></div><div class="item"><h2>水龍吟 癸未闌春悼己巳</h2><div class="meta">汪洋</div><div class="content">海棠已殉東風，
+世間從此芳菲歇。
+殘燈院落，
+層陰天氣，
+濛濛黃蝶。
+舉酒無心，
+拈花難笑，
+盃盤空</div></div><div class="item"><h2>水龍吟 舟中望闋</h2><div class="meta">汪洋</div><div class="content">伏城暗雨飛來，
+柔條競向風前折。
+輕煙漾瓦，
+江船抛浪，
+星萍執别。
+鏽染危欄，
+孤燈罩我，
+冷愁如</div></div><div class="item"><h2>水龍吟 之禾木，宿大黑湖氈帳</h2><div class="meta">汪洋</div><div class="content">雪峰欲破斜陽，
+天風捲稗添岑寂。
+山懸馬徑，
+霞湮霜樹，
+夜氛暗織。
+氈裹燈微，
+爐煎夢冷，
+恍乘虛</div></div><div class="item"><h2>翠樓吟</h2><div class="meta">汪洋</div><div class="content">衣影憑軒，
+扶燈閱鏡，
+清輝冷照何世。
+霜街流脆葉，
+撲危壁紛紛飛矢。
+秋魂過騎。
+更摘取黃花，
+空</div></div><div class="item"><h2>四行仓库</h2><div class="meta">何为民</div><div class="content">百夫之特，
+何赎以身，
+最钦孤岛屯师，
+较田横五百士尤烈；
+万众一心，
+披靡所向，
+莫道金瓯完璧，
+</div></div><div class="item"><h2>念奴嬌 大蘇前遊赤壁之夕孤飛雲館吟聚</h2><div class="meta">邵林</div><div class="content">舉頭今古，
+是何人遺我，
+胸中雲物。
+恍見當時風露下，
+一舸乘濤如葉。
+素魄流空，
+清尊在手，
+八表</div></div><div class="item"><h2>瑞龙吟 重過東湖，用清真韵並倚四聲</h2><div class="meta">邵林</div><div class="content">長堤路。
+凝對怨草銜珠，
+倦煙籠樹。
+迎宵蟾魄微茫，
+舊時俊賞，
+都歸甚處。
+悄延佇。
+還記露荷香裏</div></div><div class="item"><h2>江城子 见清吟兄七律“为山西黑砖窑死难童工致哀“及配图感题</h2><div class="meta">顾敏燕</div><div class="content">无情风雨落青梅，
+最堪悲，
+逝芳菲。
+都道心伤，
+零落未知时。
+朵朵血痕桃李艳，
+生与死，
+若尘泥。</div></div><div class="item"><h2>踏莎行  柳如是诞辰三百九十周年感题</h2><div class="meta">顾敏燕</div><div class="content">十里青山，
+七溪流水，
+忽来一叶扁舟子。
+蛾眉儒士恁风流，
+弦听绿绮文君醉。
+身似杨花，
+心如寒蕊，</div></div><div class="item"><h2>八声甘州  题袁江先生长卷山水图《秋江吟》</h2><div class="meta">顾敏燕</div><div class="content">看秋山千叠尽霜红，
+远峰卷云涛。
+有轻舟闲泊，
+骚人问渡，
+数曲清箫。
+万象皆来眼底，
+且待吾挥毫。</div></div><div class="item"><h2>踏莎行 读晦窗诗词感而填词一曲以赠</h2><div class="meta">顾敏燕</div><div class="content">竹外梅边，
+云端梦里，
+阑珊灯火依稀是。
+东风手暖握冰寒，
+温柔语对清秋你。
+忧喜谁知，
+心弦我理，</div></div><div class="item"><h2>水龍吟 人日登大明寺平山堂</h2><div class="meta">錢之江</div><div class="content">水雲遠帶山容，
+天分江影平於檻。
+湖山賓主，
+一杯欲酹，
+寒波澹澹。
+林表明金，
+舟痕紆綠，
+歸鴉數</div></div><div class="item"><h2>鷓鴣天  華藏山行</h2><div class="meta">李映斌</div><div class="content">攜侶來尋草木鄰，
+滿陂蔬果競天眞。
+秋邊徑仄人蹤罕，
+塵外林深鳥語頻。
+山有豁，
+水無紋。
+行行勸客</div></div><div class="item"><h2>滿庭芳 乙未穀雨，與諸朋有明月山之行，是夜小飲約寄此調</h2><div class="meta">李映斌</div><div class="content">里巷燈幽，
+樓臺歌隱，
+清宵綠蟻離筵。
+閒吟小盞，
+淑氣漫爐邊。
+卻問巖廊碧嶂，
+明月下，
+幾許愁煙</div></div><div class="item"><h2>赠浙江吟边无翼鸟张海燕女史</h2><div class="meta">苏俊</div><div class="content">论才在断肠漱玉之间，
+只张罗李妁桃媒，
+但嫁与唐诗汉赋，
+誓海盟山，
+珠联璧合，
+双飞休道鸟无翼；
+</div></div><div class="item"><h2>操蛇行</h2><div class="meta">张文胜</div><div class="content">昊天不吊人间苦，
+九州何所见汤武。
+东门空种五色瓜，
+那及西江操蛇舞。
+操蛇舞，
+铜山富。
+巍巍阿阁</div></div><div class="item"><h2>水龙吟 伯狐师弟岁末返乡过金陵余不能候留此阕迟之</h2><div class="meta">张文胜</div><div class="content">天涯季子归来，
+依稀认得金陵么。
+练湖依旧，
+蒋山无恙，
+台城深锁。
+风雪南朝，
+萧条故垒，
+黄昏灯</div></div><div class="item"><h2>江梅引两解</h2><div class="meta">张文胜</div><div class="content">去年曾探雪中梅。
+万株开。
+故人来。
+尤赏一枝清绝倚亭台。
+今岁轻将芳信误，
+两三纸，
+锦书寄，
+能</div></div><div class="item"><h2>江梅引两解</h2><div class="meta">张文胜</div><div class="content">与君有约订寒梅。
+雪中开。
+几时来。
+随我漫山游遍共登台。
+一夜月明光似海，
+递金盏，
+听玉笛，
+却</div></div><div class="item"><h2>太行水镇</h2><div class="meta">王海亮</div><div class="content">品酒洌泉香，
+看天高云淡，
+万丈豪情飞易水；
+乐人淳地朴，
+祈国泰民安，
+千年好梦载乡愁。</div></div><div class="item"><h2>人生天地间，忽如远行客</h2><div class="meta">吴建伟</div><div class="content">征鸿世界；
+走马生涯。</div></div><div class="item"><h2>题四行仓库</h2><div class="meta">缪旭东</div><div class="content">仓库本无殊，
+但八百男儿用命，
+孤岛血浮，
+青史为之钤毅魄；
+丈夫真有种，
+赴四行死地扛旗，
+千秋气</div></div><div class="item"><h2>题“人生天地间，忽如远行客”</h2><div class="meta">何战军</div><div class="content">嗟朝暮霜蓬倏尔，
+百年幻梦醒谁？
+天地蜉蝣悲寄寓；
+叹蹉跎尘秕纷然，
+何日扁舟载我，
+江湖契阔钓烟波</div></div><div class="item"><h2>题赠景行书院</h2><div class="meta">崔鲲</div><div class="content">大道无疆，
+悟道即由凡入圣；
+景行有召，
+践行必惠己及人。</div></div><div class="item"><h2>题引云阁</h2><div class="meta">冯争艳</div><div class="content">斗拱流丹，
+飞檐衔碧，
+愿有一登，
+随云直越青霄上；
+士臣远集，
+词赋相酬，
+宜当共赏，
+与楚同辉天</div></div><div class="item"><h2>水龙吟 己丑上元咏梅恭祝蛰师并晦窗先生耆寿</h2><div class="meta">刘云芳</div><div class="content">绿筠遥上灵峰，
+绛绡香噀寒烟翠。
+夔公歌赋，
+癯仙餐雪，
+浅眠云被。
+特地烘晴，
+柳边羞见，
+过鸿声</div></div><div class="item"><h2>踏莎行 夜宿怀柔八宝堂</h2><div class="meta">刘云芳</div><div class="content">月浸澄溪，
+林摇薄晚。
+欢筵散尽寒侵半。
+客思无语坐灯宵，
+墙阴又满梨花片。
+老味兼怀，
+纤葱搦管。</div></div><div class="item"><h2>翠楼吟 辛卯寄怀梅兮若</h2><div class="meta">刘云芳</div><div class="content">熨练流红，
+梳绦点碧，
+莺声腻涨春绪。
+歌翻衣上雪，
+记帘箔斜曛盈缕。
+泥涂鸿去。
+正短策淹徊，
+因</div></div><div class="item"><h2>行香子 龙进溪</h2><div class="meta">刘云芳</div><div class="content">一径丛篁，
+翠入溪光。
+踏青石、
+还过飞梁。
+吊楼盘峙，
+莺语轩窗。
+对泉边人，
+禅中境，
+阶前芳。</div></div><div class="item"><h2>寒江吟·夜宿盐城海畔某舟中</h2><div class="meta">冯永军</div><div class="content">沧波浩浩，
+倩何人，
+重问鸥盟。
+任露湿薄襟，
+霜侵短鬓，
+为谁豪气纵横。
+又是千山落木，
+翠澜冷长</div></div><div class="item"><h2>《變法行》為芥侌先生手摹江山攬勝啚作並序</h2><div class="meta">陳興武</div><div class="content">故人搖曳來，
+置酒為登臺。
+慎莫高聲語，
+恐驚風氣開。
+造次問君何遽爾，
+恍疑出處挾雲雷。
+摶行直上</div></div><div class="item"><h2>水龍吟</h2><div class="meta">陳興武</div><div class="content">竟誰揮麈東來，
+卻教流轉江湖久。
+記猶傾蓋，
+辱垂青眼，
+誼同師友。
+莫逆論交，
+十年過隙，
+乍驚回</div></div><div class="item"><h2>鹊踏枝 邕市送春， 屡欲游合浦， 未果行。 百无聊赖，</h2><div class="meta">陈迩冬</div><div class="content">作雨作雷三月暮。
+春去匆匆，
+零落红繁蕗。
+邕水斜阳飞鸟渡，
+湿云垂处天涯路。
+初服初心都未负。
+何</div></div><div class="item"><h2>鹊踏枝 邕市送春， 屡欲游合浦， 未果行。 百无聊赖，</h2><div class="meta">陈迩冬</div><div class="content">陌上花开歌缓缓。
+我马虺隤，
+应是归时晚。
+好约迟来浑已惯，
+南溟闲看春云展。
+苍狗白衣终易散。
+毕</div></div><div class="item"><h2>南山竹海行</h2><div class="meta">楊雪窗</div><div class="content">人不見七賢隱，
+鳳不聞高岡鳴。
+萬畝風篁動笙籟，
+滿山空翠若為情？
+稚筍似龍蟄岩麓，
+擘土紛紛喜雨足</div></div><div class="item"><h2>鬻歌行</h2><div class="meta">楊雪窗</div><div class="content">朝鬻歌，
+鬻歌在城南；
+暮鬻歌，
+鬻歌在城北。
+三朝三暮送日月，
+城南城北無人識。
+我向紅塵深處行，</div></div><div class="item"><h2>棗樹行</h2><div class="meta">楊雪窗</div><div class="content">三十年前尚無我，
+魁軀凜凜立庭中。
+風劍霜刀削出崢嶸勢，
+千枝萬柯作虯龍。
+春盡花發孰能覺，
+鎮日香</div></div><div class="item"><h2>駕車行</h2><div class="meta">楊雪窗</div><div class="content">嘀嘀嘀，
+嗚嗚嗚。
+不聞鳴笛聲，
+但見稚童呼。
+阿甥三四齡，
+簷外駕小車。
+小車如掌大，
+驚塵過九衢</div></div><div class="item"><h2>水龍吟 題《碧山樂府》</h2><div class="meta">楊雪窗</div><div class="content">晚芳一例都休，
+眼穿依舊橫平楚。
+滿庭覆翠，
+怎堪啼鴂，
+一聲聲苦。
+故國風煙，
+青山喬木，
+怨魂誰</div></div><div class="item"><h2>踏莎行 寒柳</h2><div class="meta">楊雪窗</div><div class="content">隔岸煙冥，
+涵波月湧，
+江天漠漠寒來重。
+最憐無地可藏鴉，
+五更驚徹南枝夢。
+遠渚低迷，
+層陰澒洞，</div></div><div class="item"><h2>水龍吟 靖港</h2><div class="meta">楊雪窗</div><div class="content">薰風吹淺蘆江，
+盤蛇小巷穿深窈。
+朱樓枕水，
+青旗換世，
+鏡中飛棹。
+岸鎖危檣，
+沙沉斷戟，
+跳魚翻</div></div><div class="item"><h2>水龍吟</h2><div class="meta">楊雪窗</div><div class="content">別來重見蘆江，
+綠痕漲岸涵雲去。
+翻飛幾點，
+盟鷗欲下，
+饒驚笑語。
+路入羊腸，
+柳藏人影，
+小橋斜</div></div><div class="item"><h2>行雪山嶂</h2><div class="meta">李治云</div><div class="content">身凌绝顶，
+石上数流云，
+一朵，
+二朵，
+三朵；
+节会清秋，
+松间听玉籁，
+百声？
+千声？
+万声。</div></div><div class="item"><h2>四行仓库</h2><div class="meta">白国成</div><div class="content">许田横五百士重生，
+孤岛孤师，
+丹心碧血杀何烈；
+若武穆一千年未死，
+如山如岳，
+铁骨钢筋撼不能。</div></div><div class="item"><h2>四行仓库</h2><div class="meta">万宇忠</div><div class="content">背城借一乎，
+古来田横岛殉齐钓鱼山死宋；
+扼腕再三者，
+大哭七十秋泣血八百士尽忠。</div></div><div class="item"><h2>四行仓库</h2><div class="meta">陈超迁</div><div class="content">负一隅而守全节，
+在昔长江头，
+于今长江尾；
+剖肝胆惟挽乾坤，
+昂扬四百士，
+壮烈八千秋。</div></div><div class="item"><h2>行路易</h2><div class="meta">毛進睿</div><div class="content">南人無恒不可以為巫為醫。
+北人有恆可以為。
+西人無恒可以為。
+東人有恆不可以為巫為醫。
+我欲行之祖寒</div></div><div class="item"><h2>隴西行</h2><div class="meta">毛進睿</div><div class="content">直北風煙出舊京。
+大荒之西逐日行。
+八駿久息泉下土，
+茂陵衰草終無情。
+垂楊十丈鎖天青。
+涇水千年濁</div></div><div class="item"><h2>踏莎行 過武大</h2><div class="meta">毛進睿</div><div class="content">高柳縈絲，
+圓荷瀉露。
+雙湖橋畔鴉寒處。
+煙蘿肯為寄梅枝，
+蓮心卻被秋風誤。
+笛上層樓，
+星沉曉渡。</div></div><div class="item"><h2>采綠吟 詠綠梅</h2><div class="meta">毛進睿</div><div class="content">夢老吳陽蝶，
+枕碧樹鬢裊晴絲。
+梨雲絮月，
+渚螺烘黛，
+苔榭橫枝。
+隔墻應有意，
+樓空鎖冷香夕下前池</div></div><div class="item"><h2>瑞龍吟 重五</h2><div class="meta">毛進睿</div><div class="content">瀛洲渡。
+爭說百舸千橈，
+繡旗斜竚。
+神龍飛沫噴珠，
+炎蒸沸海，
+重黎亢怒。
+更行雨。
+開罷者番花信</div></div><div class="item"><h2>新雁過妝樓 北行</h2><div class="meta">毛進睿</div><div class="content">大野龍蟄，
+追夢昔游，
+行雲行雨空山。
+闊江沉浪，
+猶喚緊征帆。
+長歌故劍霜華老，
+事清遊辭關亦浩然</div></div><div class="item"><h2>贺第二届全国青年诗词楹联家论坛在渝举行</h2><div class="meta">蔡聪</div><div class="content">鸡声浮月白，
+伫一楼秋雨嘉陵，
+襟抱雄开谐款曲；
+龙隐接天青，
+托几道春风词笔，
+江山真不负才人。</div></div><div class="item"><h2>寄独行者</h2><div class="meta">张洋</div><div class="content">任来之往之，
+得也失也。
+伤心处本尘寰过客，
+更那堪盛衰翰墨，
+翻覆人情，
+徒留怒发冲冠。
+恨不得揽</div></div></main>
+<footer class="footer"><div class="seal-sm">荆</div><div>荆南杞梓 · 诗分站</div><div class="links"><a href="https://jingnan.net">主站</a><a href="../index.html">本站首页</a></div><div class="honest">数据来自开放来源 · 未逐字核对原典 · 页内查找用 Ctrl+F</div></footer>
+<div class="bottom-nav"><a href="https://shi.jingnan.net"><span class="ico">◇</span>诗</a><a href="https://ci.jingnan.net"><span class="ico">◇</span>词</a><a href="https://qu.jingnan.net"><span class="ico">◇</span>曲</a><a href="https://xiaoshuo.jingnan.net"><span class="ico">◇</span>小说</a><a href="https://shishu.jingnan.net"><span class="ico">◇</span>史书</a><a href="https://jingshu.jingnan.net"><span class="ico">◇</span>经书</a><a href="https://guwen.jingnan.net"><span class="ico">◇</span>古文</a><a href="https://zibu.jingnan.net"><span class="ico">◇</span>诸子</a><a href="https://guwenzi.jingnan.net"><span class="ico">◇</span>古文字</a><a href="https://gelv.jingnan.net"><span class="ico">◇</span>格律</a></div><script src="../site-extra.js"></script></body></html>
